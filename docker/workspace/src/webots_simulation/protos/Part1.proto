@@ -35,7 +35,7 @@ PROTO Part1 [
     }
     physics Physics {
       density -1
-      mass 0.01
+      mass 0.001
     }
   }
 }

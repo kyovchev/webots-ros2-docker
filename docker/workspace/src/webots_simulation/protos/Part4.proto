@@ -1,0 +1,41 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/BrushedAluminium.proto"
+
+PROTO Part4 [
+  field SFVec3f    translation    0 0 0
+  field SFRotation rotation       0 0 1 0
+  field SFString   name           "Part4"
+]
+{
+  Solid {
+    translation IS translation
+    rotation IS rotation
+    children [
+      Pose {
+        children [
+          Shape {
+            appearance BrushedAluminium {
+              colorOverride 1 1 1
+            }
+            geometry Mesh {
+              url [
+                "./stls/Part4.stl"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+    name IS name
+    boundingObject Mesh {
+      url [
+        "./stls/Part4.stl"
+      ]
+    }
+    physics Physics {
+      density -1
+      mass 0.001
+    }
+  }
+}
